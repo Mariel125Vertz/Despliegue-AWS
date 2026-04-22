@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>mariloks</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#fff5f5;
+            text-align:center;
+            padding:40px;
+        }
+
+        h1{
+            color:#b91c1c;
+        }
+
+        .card{
+            background:white;
+            width:320px;
+            margin:auto;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        input{
+            width:90%;
+            padding:10px;
+            margin:8px 0;
+            border:1px solid #fca5a5;
+            border-radius:6px;
+        }
+
+        button{
+            background:#dc2626;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:6px;
+            cursor:pointer;
+        }
+
+        .resultado{
+            margin-top:15px;
+            background:#fee2e2;
+            padding:8px;
+            border-radius:6px;
+            font-size:13px;
+            color:#7f1d1d;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<h1>Algoritmo Heurística</h1>
+
+<div class="card">
+<form method="POST">
+
+    <label>Estado inicial</label><br>
+    <input name="inicial" placeholder="4 2 3 1" required>
+
+    <label>Solución</label><br>
+    <input name="solucion" placeholder="1 2 3 4" required>
+
+    <br><br>
+    <button type="submit">Resolver</button>
+
+</form>
+
+{% if resultado %}
+<div class="resultado">
+{{ resultado }}
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>
